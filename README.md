@@ -1,65 +1,28 @@
-# 👋 Hi, I'm Jabari
-<p align="center">
-  <a href="https://sites.google.com/view/jabari-belgrave/home">
-    <img src="https://img.shields.io/badge/Visit-Portfolio-blue?style=plastic" alt="Portfolio Badge">
-  </a>
-  <a href="https://www.linkedin.com/in/jabaribelgrave/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn Badge">
-  </a>
-</p>
-I'm an AI Programmer with a strong focus on real-time mutli-threaded navigation, and game AI systems. My work spans from custom pathfinding systems such as A* to velocity-based avoidance algorithms, and probabilistic modeling, and I've built everything in a fully custom C++ engine.
+# Jabari Belgrave
 
-* 💡 AI Specialization
-* 🧠 Passionate about AI, optimization, and system design
-* 💬 I love talking about AI pathfinding, and AI systems
+**C++ Systems Engineer | Game Engines & Real-Time Simulation**
 
----
+<img src="./assets/icons/briefcase-business.svg" width="16" height="16" align="absmiddle" alt=""> [Portfolio](https://sites.google.com/view/jabari-belgrave/home) &nbsp;&nbsp; <img src="./assets/icons/contact.svg" width="16" height="16" align="absmiddle" alt=""> [LinkedIn](https://www.linkedin.com/in/jabaribelgrave/) &nbsp;&nbsp; <img src="./assets/icons/gamepad-2.svg" width="16" height="16" align="absmiddle" alt=""> [itch.io](https://jabari-belgrave.itch.io/)
 
-## 📌 Featured Projects
+I build game engines, developer tools, and real-time simulation systems in C++. I'm especially interested in how systems share data, how work gets scheduled across threads, and how to make that behavior visible to the people debugging it.
 
-Here are some of my pinned and active repositories:
+## <img src="./assets/icons/cpu.svg" width="22" height="22" align="absmiddle" alt=""> What I'm building
 
-<div align="center">
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/JoggingCloud/3D-Multi-Threaded-AI-Navigation-with-Pathfinding-and-Obstacle-Avoidance">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=JoggingCloud&repo=3D-Multi-Threaded-AI-Navigation-with-Pathfinding-and-Obstacle-Avoidance&theme=github_dark&cache_seconds=1"/>
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/JoggingCloud/The-Maze">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=JoggingCloud&repo=The-Maze&theme=github_dark&cache_seconds=1"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/JoggingCloud/Markov-Chain-System">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=JoggingCloud&repo=Markov-Chain-System&theme=github_dark&cache_seconds=1"/>
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/JoggingCloud/Navisyn-Engine">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=JoggingCloud&repo=Navisyn-Engine&theme=github_dark&cache_seconds=1"/>
-      </a>
-    </td>
-  </tr>
-</table>
-</div>
+**Synora** is my C++20 game engine and editor for Windows and Linux. My focus is the connection between the tools and the runtime:
 
----
+- The editor's Game view and the standalone application run the same gameplay code.
+- Native C++ scripts compile into a separate module that can reload while the editor stays open.
+- A custom UI system powers both the project launcher and the editor, including its profiler and visual debugging tools.
 
-## 📊 GitHub Stats
+## Selected projects
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JoggingCloud&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1)
+| Project | Engineering focus |
+| :--- | :--- |
+| <img src="./assets/icons/boxes.svg" width="20" height="20" align="absmiddle" alt=""> [**Navisyn Engine**](https://github.com/JoggingCloud/Navisyn-Engine) | Built a C++ engine with a multithreaded job system, event dispatch, math libraries, and a Direct3D 11 renderer. |
+| <img src="./assets/icons/route.svg" width="20" height="20" align="absmiddle" alt=""> [**3D Navigation**](https://github.com/JoggingCloud/3D-Multi-Threaded-AI-Navigation-with-Pathfinding-and-Obstacle-Avoidance) | Combined multithreaded pathfinding on a navigation mesh with velocity-based local avoidance so agents can react to nearby traffic. |
+| <img src="./assets/icons/grid-2x2.svg" width="20" height="20" align="absmiddle" alt=""> [**The Maze**](https://github.com/JoggingCloud/The-Maze) | Paired grid-based pathfinding on worker threads with state machines that decide how agents behave. |
+| <img src="./assets/icons/messages-square.svg" width="20" height="20" align="absmiddle" alt=""> [**Markov Chain System**](https://github.com/JoggingCloud/Markov-Chain-System) | Built a dialogue system that tracks conversation history and uses first- through fourth-order Markov chains to generate responses. |
 
-![JoggingCloud's GitHub Stats](https://github-readme-stats.vercel.app/api?username=JoggingCloud\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true\&include_all_commits=true\&cache_seconds=1)
+**Explore the Navisyn source:** [Core](https://github.com/JoggingCloud/Navisyn-Engine/tree/main/Engine/Code/Engine/Core) · [Math](https://github.com/JoggingCloud/Navisyn-Engine/tree/main/Engine/Code/Engine/Math) · [Input](https://github.com/JoggingCloud/Navisyn-Engine/tree/main/Engine/Code/Engine/Input) · [Renderer](https://github.com/JoggingCloud/Navisyn-Engine/tree/main/Engine/Code/Engine/Renderer)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=JoggingCloud\&theme=tokyonight\&hide_border=true)](https://git.io/streak-stats)
-
----
-
-> 🔍 Looking to collaborate on AI-heavy systems, and or other gameplay systems.
-
-Thanks for stopping by!
+[All repositories](https://github.com/JoggingCloud?tab=repositories) · [Contribution history](https://github.com/JoggingCloud#js-contribution-activity)
